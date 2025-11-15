@@ -1,0 +1,157 @@
+.my-work {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    margin: 80px 170px;
+}
+.mywork-title {
+    position: relative;
+}
+.mywork-title h1 {
+    padding: 0 30px;
+    font-size: 80px;
+    font-weight: 600;
+}
+.mywork-title img {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+}
+.projec-feature {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 20px;
+    height: 50px;
+}
+.projec-feature button {
+    border: none;
+    border-radius: 50px;
+    background: linear-gradient(280deg, #001fff 40%, #bcbbd2 90%);
+    font-size: 23px;
+    font-weight: 700;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.projec-feature button a {
+    text-decoration: none;
+    color: white;
+}
+.project-name {
+    font-size: 25px;
+    margin-left: 10px;
+}
+.project-decription {
+    font-size: 20px;
+    padding: 0 10px;
+    margin-top: 10px;
+    font-weight: 600;
+}
+.mywork-container img {
+    width: 420px;
+    height: 280px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    transition: 0.8s;
+    cursor: pointer;
+}
+.mywork-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px;
+}
+.mywork-container img:hover {
+    transform: scale(1.1);
+    border: 4px solid rgb(48, 38, 228);
+    border-radius: 10px;
+    transition: 0.8s;
+}
+.projec-feature button:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s;
+    border: 2px solid white;
+}
+@media (max-width:768px) {
+    .my-work {
+        gap: 50px;
+        margin: 50px 50px;
+        align-items: start;
+    }
+    .mywork-title h1 {
+        padding: 0;
+        font-size: 50px;
+        font-weight: 600;
+    }
+    .mywork-title img {
+        width: 130px;
+        margin-right: -20px;
+    }
+    .mywork-container {
+        grid-template-columns: 1fr 1fr;
+        gap: 60px;
+    }
+    .mywork-container img {
+        width: 300px;
+        height: 200px;
+    }
+    .projec-feature {
+        display: flex;
+        flex-direction: column;
+    }
+    .projec-feature button {
+        font-size: 20px;
+        font-weight: 300;
+        margin-top: 5px;
+    }
+    .project-name {
+        font-size: 30px;
+    }
+    .project-decription {
+        display: none;
+    }
+}
+@media (max-width:500px) {
+    .mywork-container {
+        gap: 30px;
+    }
+    .mywork-container img {
+        width: 180px;
+        height: 150px;
+    }
+    .project-name {
+        font-size: 18px;
+        margin-top: -12px;
+    }
+    .projec-feature button {
+        font-size: 15px;
+        font-weight: 300;
+        margin-top: 5px;
+    }
+}
+@media (max-width:450px) {
+    .mywork-container {
+        gap: 20px;
+    }
+    .mywork-container img {
+        width: 150px;
+        height: 130px;
+    }
+    .project-name {
+        font-size: 15px;
+        margin-top: -12px;
+    }
+    .projec-feature button {
+        font-size: 13px;
+        font-weight: 200;
+        margin-top: 5px;
+    }
+}
+@media (max-width:412px) {
+    .my-work {
+        margin: 0 40px;
+    }
+}

@@ -1,0 +1,10 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  height: 100vh;
+  background-color: #0d0d4f;
+  color: white;
+  font-family: 'Outfit';
+}

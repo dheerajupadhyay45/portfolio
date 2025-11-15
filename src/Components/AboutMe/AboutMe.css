@@ -1,0 +1,236 @@
+.about {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    margin: 80px 100px;
+}
+.about-title {
+    position: relative;
+}
+.about-title h1 {
+    padding: 0 30px;
+    font-weight: 600;
+    font-size: 80px;
+}
+.about-title img {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    z-index: -1;
+}
+.about-sections {
+    display: flex;
+    gap: 50px;
+}
+.about-left img {
+    border-radius: 50px;
+}
+.about-right{
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+}
+.about-para {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 24px;
+    font-weight: 500;
+}
+.about-skills {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.about-skill {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    transition: 0.3s;
+}
+.about-skill p {
+    min-width: 250px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.about-skill hr {
+    outline: none;
+    border: none;
+    width: 50%;
+    height: 8px;
+    border-radius: 50px;
+    background: linear-gradient(260deg, #001fff -5.09%, #bcbbd2 106.28%);
+}
+.about-skill #hr1 {
+    width: 60%;
+}
+.about-skill #hr2 {
+    width: 40%;
+}
+.about-skill #hr3 {
+    width: 50%;
+}
+.about-skill #hr4 {
+    width: 55%;
+}
+.about-skill #hr5 {
+    width: 45%;
+}
+.about-achievements {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    margin-bottom: 80px;
+}
+.about-achievements hr {
+    width: 8px;
+    background: white;
+}
+.about-achievement {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    transition: 0.5s;
+}
+.about-achievement h1 {
+    font-size: 60px;
+    font-weight: 700;
+    background: linear-gradient(260deg, #001fff -5.09%, #bcbbd2 106.28%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.about-achievement p {
+    font-size: 22px;
+    font-weight: 500;
+}
+.about-skill:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.about-achievement:hover {
+    transform: scale(1.12);
+    transition: 0.5s;
+}
+@media (max-width:768px) {
+    .about {
+        gap: 80px;
+        margin: 50px 70px;
+        align-items: start;
+    }
+    .about-title h1 {
+        font-size: 50px;
+        padding: 0 20px;
+        
+    }
+    .about-title img {
+        width: 130px;
+        right: 90px;
+    }
+    .about-sections {
+        flex-direction: column;
+    }
+    .about-left {
+        display: none;
+    }
+    .about-para {
+        font-size: 25px;
+        line-height: 32px;
+    }
+    .about-skill {
+        gap: 20px;
+        align-items: center;
+    }
+    .about-skill p {
+        font-size: 20px;
+    }
+    .about-skill hr {
+        height: 6px;   
+    }
+    .about-skill #hr1 {
+        width: 40%;
+    }
+    .about-skill #hr2 {
+        width: 20%;
+    }
+    .about-skill #hr3 {
+        width: 30%;
+    }
+    .about-skill #hr4 {
+        width: 45%;
+    }
+    .about-skill #hr5 {
+        width: 25%;
+    }
+    .about-achievements {
+        justify-content: space-between;
+    }
+    .about-achievement {
+        gap: 10px;
+    }
+    .about-achievement h1 {
+        font-size: 34px;
+        font-weight: 700;
+    }
+    .about-achievement p {
+        font-size: 16px;
+        text-align: center;
+    }
+}
+@media (max-width:500px) {
+    .about-title h1 {
+        font-size: 45px;
+    }
+    .about-para p {
+        font-size: 18px;
+    }
+    .about-skill {
+        gap: 5px;
+    }
+    .about-skills {
+        gap: 10px;
+    }
+    .about-skill p {
+        font-size: 15px;
+    }
+    .about-skill #hr1 {
+        width: 30%;
+    }
+    .about-skill #hr2 {
+        width: 10%;
+    }
+    .about-skill #hr3 {
+        width: 15%;
+    }
+    .about-skill #hr4 {
+        width: 25%;
+    }
+    .about-skill #hr5 {
+        width: 15%;
+    }
+}
+@media (max-width:412px) {
+    .about-title {
+        margin-left: -50px;
+    }
+    .about-para {
+        margin-left: -30px;
+        width: 300px;
+    }
+    .about-para p {
+        font-size: 18px;
+    }
+    .about-skills {
+        margin-left: -30px;
+    }
+    .about-skills hr {
+        margin-left: -45px;
+    }
+    .about-achievements {
+        gap: 50px;
+        margin-left: -25px;
+    }
+}
